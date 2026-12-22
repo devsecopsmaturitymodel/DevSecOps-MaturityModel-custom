@@ -1,3 +1,9 @@
+# Activities selected for the custom model. The generator keeps only
+# activities listed here (or in implementations/), and rejects
+# dependsOn references to activities outside this set, so the
+# prerequisites of the selected activities are included as well:
+# Defined build process, Version control, Automated deployment
+# process, Inventory of production components and Smoke Test.
 Test and Verification:
   Consolidation:
     Simple false positive treatment:
@@ -6,6 +12,16 @@ Test and Verification:
   Application tests:
     Security unit tests for important components:
       level: 1
+    Smoke Test:
+Build and Deployment:
+  Build:
+    Defined build process:
+  Deployment:
+    Inventory of production components:
+    Automated deployment process:
+Implementation:
+  Development and Source Control:
+    Version control:
 Culture and Organization:
   Education and Guidance:
     Security code review:
