@@ -1,0 +1,67 @@
+---
+# Example meta.yaml for the custom DSOMM model in this repository.
+#
+# Based on src/assets/YAML/meta.yaml of the DevSecOps-MaturityModel app.
+# The only intended customisations are the team names below: they match
+# the teamsEvidence keys used in data/custom/implementations/*.yaml
+# (A, B and the shared platform team platformZ), so the evidence shown
+# in the UI is attributed to teams that exist in this list.
+# Edit the teams/teamGroups to your own organisation's teams.
+
+browserSettings:
+  changeTeamNames: true
+  changeProgressionDefinition: true
+
+teamProgressFile: 'team-progress.yaml'
+teamEvidenceFile: 'team-evidence.yaml'
+progressDefinition:
+  Not implemented:
+    score: 0%
+    definition: Activity not started and not planned
+  Started:
+    score: 20%
+    definition: Activity has been started, or completed for a few applications
+  Partly implemented:
+    score: 50%
+    definition: Activity has been implemented for at least half of the applications
+  Fully implemented:
+    score: 100%
+    definition: Fully implemented for (almost) all applications
+
+teams:
+  - A
+  - B
+  - platformZ
+teamGroups:
+  Applications:
+    - A
+    - B
+  All teams:
+    - A
+    - B
+    - platformZ
+
+activityFiles:
+  - default/model.yaml
+
+lang: en
+strings:
+  en:
+    allTeamsGroupName: 'All teams'
+    maturityLevels:
+      [
+        'Level 1: Basic understanding of security practices',
+        'Level 2: Adoption of basic security practices',
+        'Level 3: High adoption of security practices',
+        'Level 4: Very high adoption of security practices',
+        'Level 5: Advanced deployment of security practices at scale',
+      ]
+    labels: ['Very Low', 'Low', 'Medium', 'High', 'Very High']
+    knowledgeLabels:
+      [
+        'Very Low (one discipline)',
+        'Low (one discipline)',
+        'Medium (two disciplines)',
+        'High (two disciplines)',
+        'Very High (three or more disciplines)',
+      ]
